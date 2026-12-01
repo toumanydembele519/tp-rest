@@ -31,3 +31,8 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Secrets locaux (jamais commites) ###
+.env
+.env.*
+!.env.example
